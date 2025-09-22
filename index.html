@@ -1,0 +1,817 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Urban Bite</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+<header>
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+
+      <!-- اللوجو -->
+    <a href="#" class="navbar-brand d-flex align-items-center">
+    <img src="images/logo.gif" 
+        alt="Urban Bite Logo" 
+        class="rounded-circle me-2" 
+        style="width:50px; height:50px; object-fit:cover;">
+    <span class="fw-bold fs-4 text-warning">Urban Bite</span>
+    </a>
+
+
+      <!-- زر الـ Burger -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- القائمة -->
+      <div class="collapse navbar-collapse" id="collapseNavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">Menu</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Pizza</a></li>
+              <li><a class="dropdown-item" href="#">Burger</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Healthy Salad</a></li>
+              <li><a class="dropdown-item" href="#">Meals</a></li>
+              <li><a class="dropdown-item" href="#">Crispy Chicken</a></li>
+              <li><a class="dropdown-item" href="#">More..</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Search -->
+        <form class="d-flex ">
+          <input class="form-control me-2 flex-wrap" type="search" placeholder="Search">
+          <button class="btn btn-outline-warning " type="submit">Search</button>
+          <button class="btn btn-outline-warning ms-2 " type="submit" data-bs-toggle="modal" data-bs-target="#myModal">Login</button>
+ 
+        </form>
+      </div>
+    </div>
+  </nav>
+           <div class="modal" id="myModal">
+            <div class="modal-dialog modal-fullscreen-sm-down modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>Login</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                         <form action="/action_page.php">
+                            <div class="mb-3 mt-3">
+                                <label for="email" class="form-label">Email:</label>
+                                <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="pwd" class="form-label">Password:</label>
+                                <input type="password" class="form-control" id="pwd" placeholder="Enter password" name="pswd">
+                            </div>
+                            <div class="form-check mb-3">
+                                <label class="form-check-label">
+                                <input class="form-check-input" type="checkbox" name="remember"> Remember me
+                                </label>
+                            </div>
+                            <button type="button" class="btn btn-warning w-100 m-auto" data-bs-dismiss="modal">LOGIN</button>
+                            </form> 
+                    </div>
+
+                </div>
+            </div>
+          </div>
+</header>
+
+
+
+    <main>
+            <div class="pos-icons position-fixed top-50 translate-middle-y end-0 mt-5 me-2 z-3" style=" margin-top: 180">
+            <ul class="nav flex-column rounded-3 shadow p-2">
+                <li class="nav-item my-1">
+                <a class="nav-link h1  opacity-75 hover-opacity-100" href="#">
+                    <i class="fab fa-facebook-square fs-3 h2 text-"></i>
+                </a>
+                </li>
+                <li class="nav-item my-1">
+                <a class="nav-link h1  opacity-75 hover-opacity-100" href="#">
+                    <i class="fab fa-twitter-square fs-3"></i>
+                </a>
+                </li>
+                <li class="nav-item my-1">
+                <a class="nav-link h1  opacity-75 hover-opacity-100" href="#">
+                    <i class="fab fa-whatsapp-square fs-3 h2"></i>
+                </a>
+                </li>
+                <li class="nav-item my-1">
+                <a class="nav-link h1  opacity-75 hover-opacity-100" href="#">
+                    <i class="fab fa-instagram-square fs-3 h2"></i>
+                </a>
+                </li>
+                <li class="nav-item my-1">
+                <a class="nav-link h1  opacity-75 hover-opacity-100" href="#">
+                    <i class="fab fa-linkedin fs-3 h2"></i>
+                </a>
+                </li>
+            </ul>
+            </div><!-- pos-icons -->
+                <!-- Carousel -->
+                <div id="demo" class="carousel slide" data-bs-ride="carousel" style=>
+
+                <!-- Indicators/dots -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+                </div>
+                
+                <!-- The slideshow/carousel -->
+                <div class="carousel-inner">
+
+                <!-- BURGER -->
+                <div class="carousel-item active">
+                    <img src="images/cburger-2.jpg" alt="Burger" class="d-block" style="width:100%; height:100vh;">
+                    <div class="carousel-caption container mb-5 bg-black bg-opacity-50 border border-1 rounded-2 border-warning" style="width: 60%;">
+                    <h3 class="h2">BURGER</h3>
+                    <p>Sink your teeth into our juicy burger 🍔 — grilled to perfection, layered with fresh veggies, and bursting with flavor.</p>
+                    <button type="submit" class="btn btn-outline-warning">Call Us</button>
+                    </div>
+                </div>
+
+                <!-- CHICKEN -->
+                <div class="carousel-item">
+                    <img src="images/cchiken.jpg" alt="Chicken" class="d-block" style="width:100%; height:100vh;">
+                    <div class="carousel-caption container mb-5 bg-black bg-opacity-50 border border-1 rounded-2 border-warning" style="width: 60%;">
+                    <h3 class="h2">CHICKEN</h3>
+                    <p>Our crispy chicken 🍗 is golden on the outside, tender inside, and seasoned with spices you’ll never forget.</p>
+                    <button type="submit" class="btn btn-outline-warning">Call Us</button>
+                    </div>
+                </div>
+
+                <!-- PIZZA -->
+                <div class="carousel-item">
+                    <img src="images/cpizza-2.jpg" alt="Pizza" class="d-block" style="width:100%; height:100vh;">
+                    <div class="carousel-caption container mb-5 bg-black bg-opacity-50 border border-1 rounded-2 border-warning" style="width: 60%;">
+                    <h3 class="h2">PIZZA</h3>
+                    <p>Hot, cheesy, and fresh from the oven 🍕 — every slice of our pizza is a perfect mix of tradition and taste.</p>
+                    <button type="submit" class="btn btn-outline-warning">Call Us</button>
+                    </div>
+                </div>
+
+                <!-- SALAD -->
+                <div class="carousel-item">
+                    <img src="images/csalad.jpg" alt="Salad" class="d-block" style="width:100%; height:100vh;">
+                    <div class="carousel-caption container mb-5 bg-black bg-opacity-50 border border-1 rounded-2 border-warning" style="width: 60%;">
+                    <h3 class="h2">SALAD</h3>
+                    <p>Fresh, colorful, and full of life 🥗 — our salad brings together crunch, flavor, and health in every bite.</p>
+                    <button type="submit" class="btn btn-outline-warning">Call Us</button>
+                    </div>
+                </div>
+
+                </div>
+
+                    </div>
+                </div>
+                
+                <!-- Left and right controls/icons -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                </div>
+                <div class="text-center py-5" style="background: linear-gradient(135deg, #212529, #ffc107);">
+                    <h1 class="display-4 fw-bold text-light">
+                        Welcome <span class="text-warning">Urban Bite 🍔</span>
+                    </h1>
+                    <p class="lead text-white-50">
+                        Step into the world of <span class="text-warning">delicious flavors</span>, 
+                        fresh meals, and unforgettable taste.
+                    </p>
+                    <button class="btn btn-outline-light btn-lg mt-3 px-4 rounded-pill">
+                        Explore Menu
+                    </button>
+                </div>
+
+
+            </main>
+
+            <section style="background: linear-gradient(135deg, #fff3e0, #ffe0b2); padding: 40px 0;">
+            <div class="second container">
+                <div class="second-had text-center mb-4">
+                <h2 class="fw-bold text-danger">🍴 The Most Famous Dishes In Our Restaurant</h2>
+                <p class="text-muted">Choose your favorite and enjoy the taste of happiness 😋</p>
+                </div>
+                <div id="accordion" class="my-4">
+
+                <!-- Fried Chicken -->
+                <div class="card shadow-sm mb-2">
+                    <div class="card-header bg-danger text-white fw-bold">
+                    <a class="btn text-white w-100 text-start" data-bs-toggle="collapse" href="#collapseOne">
+                        🍗 Fried Chicken
+                    </a>
+                    </div>
+                    <div id="collapseOne" class="collapse show" data-bs-parent="#accordion">
+                    <div class="card-body">
+                        <h5 class="card-title">Crispy Fried Chicken</h5>
+                        <p class="card-text">
+                        Golden and crunchy on the outside, tender and juicy on the inside. Served with spicy dip and fries.  
+                        </p>
+                        <ul>
+                        <li>2 Pieces Meal</li>
+                        <li>4 Pieces Family Box</li>
+                        <li>Spicy Crispy Bucket</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-danger">Order Now</a>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Salad -->
+                <div class="card shadow-sm mb-2">
+                    <div class="card-header bg-success text-white fw-bold">
+                    <a class="collapsed btn text-white w-100 text-start" data-bs-toggle="collapse" href="#collapseTwo">
+                        🥗 Type Of Salad
+                    </a>
+                    </div>
+                    <div id="collapseTwo" class="collapse" data-bs-parent="#accordion">
+                    <div class="card-body">
+                        <h5 class="card-title">Fresh & Healthy Salads</h5>
+                        <p class="card-text">
+                        Perfect choice for a light and healthy meal.  
+                        </p>
+                        <ul>
+                        <li>Greek Salad – Feta, Olives, Tomatoes</li>
+                        <li>Caesar Salad – Chicken, Croutons, Dressing</li>
+                        <li>Garden Salad – Lettuce, Carrots, Cucumbers</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-success">Try Now</a>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="card shadow-sm mb-2">
+                    <div class="card-header bg-warning text-dark fw-bold">
+                    <a class="collapsed btn text-dark w-100 text-start" data-bs-toggle="collapse" href="#collapseThree">
+                        🍕 Type Of Pizza
+                    </a>
+                    </div>
+                    <div id="collapseThree" class="collapse" data-bs-parent="#accordion">
+                    <div class="card-body">
+                        <h5 class="card-title">Cheesy & Delicious Pizza</h5>
+                        <p class="card-text">
+                        Hot from the oven with gooey cheese and crispy crust.  
+                        </p>
+                        <ul>
+                        <li>Margherita – Mozzarella & Basil</li>
+                        <li>Pepperoni – Loaded with Spicy Pepperoni</li>
+                        <li>Veggie Pizza – Mushrooms, Peppers, Onions</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-warning">Grab a Slice</a>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Burger -->
+                <div class="card shadow-sm mb-2">
+                    <div class="card-header bg-primary text-white fw-bold">
+                    <a class="collapsed btn text-white w-100 text-start" data-bs-toggle="collapse" href="#collapseFour">
+                        🍔 Juicy Burgers
+                    </a>
+                    </div>
+                    <div id="collapseFour" class="collapse" data-bs-parent="#accordion">
+                    <div class="card-body">
+                        <h5 class="card-title">American Style Burgers</h5>
+                        <p class="card-text">
+                        Grilled to perfection with fresh buns and toppings.  
+                        </p>
+                        <ul>
+                        <li>Classic Beef Burger</li>
+                        <li>Cheese Overload Burger</li>
+                        <li>Double Patty Monster</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary">Order Burger</a>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="card shadow-sm mb-2">
+                    <div class="card-header bg-secondary text-white fw-bold">
+                    <a class="collapsed btn text-white w-100 text-start" data-bs-toggle="collapse" href="#collapseFive">
+                        🍝 Italian Pasta
+                    </a>
+                    </div>
+                    <div id="collapseFive" class="collapse" data-bs-parent="#accordion">
+                    <div class="card-body">
+                        <h5 class="card-title">Authentic Italian Pasta</h5>
+                        <p class="card-text">
+                        A delightful mix of sauces and toppings straight from Italy.  
+                        </p>
+                        <ul>
+                        <li>Spaghetti Bolognese</li>
+                        <li>Alfredo Pasta</li>
+                        <li>Penne Arrabiata</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-secondary">Taste It</a>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="card shadow-sm mb-2">
+                    <div class="card-header bg-info text-white fw-bold">
+                    <a class="collapsed btn text-white w-100 text-start" data-bs-toggle="collapse" href="#collapseSix">
+                        🥤 Cold & Hot Drinks
+                    </a>
+                    </div>
+                    <div id="collapseSix" class="collapse" data-bs-parent="#accordion">
+                    <div class="card-body">
+                        <h5 class="card-title">Refreshing Beverages</h5>
+                        <p class="card-text">
+                        Stay refreshed with our wide variety of drinks.  
+                        </p>
+                        <ul>
+                        <li>Fresh Juices – Orange, Mango, Strawberry</li>
+                        <li>Soft Drinks – Coke, Sprite, Fanta</li>
+                        <li>Hot Beverages – Cappuccino, Latte, Tea</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-info">Get Drink</a>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="card shadow-sm mb-2">
+                    <div class="card-header bg-dark text-white fw-bold">
+                    <a class="collapsed btn text-white w-100 text-start" data-bs-toggle="collapse" href="#collapseSeven">
+                        🍩 Sweet Desserts
+                    </a>
+                    </div>
+                    <div id="collapseSeven" class="collapse" data-bs-parent="#accordion">
+                    <div class="card-body">
+                        <h5 class="card-title">Irresistible Desserts</h5>
+                        <p class="card-text">
+                        End your meal with sweetness and joy.  
+                        </p>
+                        <ul>
+                        <li>Chocolate Lava Cake</li>
+                        <li>Cheesecake with Strawberry</li>
+                        <li>Classic Donuts</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-dark">Order Dessert</a>
+                    </div>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+            </section>
+
+          <section class="py-5" style="background: linear-gradient(135deg, #ffffff, #f8f9fa);">
+            <div class="container">
+
+                <!-- Part 1 -->
+                <div class="third-part1 col-12 mb-4 p-4 shadow-sm" style="background:#fff; border-radius:10px; border:1px solid #eee;">
+                <div class="third-head text-center mb-3">
+                    <h2 class="fw-bold text-primary">Translate From Arabic To French</h2>
+                </div>
+                <h5 class="text-secondary">Write And Translate Press Here</h5>
+                <button type="button" class="btn btn-success mb-3" data-bs-toggle="modal" data-bs-target="#modal1">
+                    Copy
+                </button>
+                <!-- Modal -->
+                <div class="modal fade" id="modal1">
+                    <div class="modal-dialog modal-sm">
+                    <div class="modal-content">
+                        <div class="modal-header bg-primary text-white">
+                        <h4 class="modal-title">Restaurant</h4>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">The Message Copied</div>
+                        <div class="modal-footer border-top-0">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <label for="comment1" class="fw-bold">Comments:</label>
+                <textarea class="form-control" rows="4" id="comment1" name="text"></textarea>
+                </div>
+
+                <!-- Part 2 -->
+                <div class="third-part2 col-12 mb-4 p-4 shadow-sm" style="background:#fff; border-radius:10px; border:1px solid #eee;">
+                <div class="third-head text-center mb-3">
+                    <h2 class="fw-bold text-success">Translate From Arabic To English</h2>
+                </div>
+                <h5 class="text-secondary">Write And Translate Press Here</h5>
+                <button type="button" class="btn btn-success mb-3" data-bs-toggle="modal" data-bs-target="#modal2">
+                    Copy
+                </button>
+                <!-- Modal -->
+                <div class="modal fade" id="modal2">
+                    <div class="modal-dialog modal-sm">
+                    <div class="modal-content">
+                        <div class="modal-header bg-success text-white">
+                        <h4 class="modal-title">Restaurant</h4>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">The Message Copied</div>
+                        <div class="modal-footer border-top-0">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <label for="comment2" class="fw-bold">Comments:</label>
+                <textarea class="form-control" rows="4" id="comment2" name="text"></textarea>
+                </div>
+
+                <!-- Part 3 -->
+                <div class="third-part3 col-12 mb-4 p-4 shadow-sm" style="background:#fff; border-radius:10px; border:1px solid #eee;">
+                <div class="third-head text-center mb-3">
+                    <h2 class="fw-bold text-warning">Translate From Arabic To German</h2>
+                </div>
+                <h5 class="text-secondary">Write And Translate Press Here</h5>
+                <button type="button" class="btn btn-success mb-3" data-bs-toggle="modal" data-bs-target="#modal3">
+                    Copy
+                </button>
+                <!-- Modal -->
+                <div class="modal fade" id="modal3">
+                    <div class="modal-dialog modal-sm">
+                    <div class="modal-content">
+                        <div class="modal-header bg-warning text-dark">
+                        <h4 class="modal-title">Restaurant</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">The Message Copied</div>
+                        <div class="modal-footer border-top-0">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <label for="comment3" class="fw-bold">Comments:</label>
+                <textarea class="form-control" rows="4" id="comment3" name="text"></textarea>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section>
+            <div class="fourth mb-5"></div>
+        </section>
+
+            <section class="py-5" style="background: #f9f9f9;">
+            <div class="fifth container row justify-content-center g-4 m-auto">
+
+                <!-- Salad -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/salad.jpg" alt="Salad">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-success fw-bold">SALAD</h4>
+                    <p class="card-text">Fresh and healthy green salads made with seasonal vegetables.</p>
+                    <a href="#" class="btn btn-outline-success">SHOW</a>
+                </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/pizza.jpg" alt="Pizza">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-danger fw-bold">PIZZA</h4>
+                    <p class="card-text">Delicious cheesy pizzas with a variety of toppings.</p>
+                    <a href="#" class="btn btn-outline-danger">SHOW</a>
+                </div>
+                </div>
+
+                <!-- Chicken -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/chiken.jpg" alt="Chicken">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-warning fw-bold">CHICKEN</h4>
+                    <p class="card-text">Juicy grilled chicken with special spices.</p>
+                    <a href="#" class="btn btn-outline-warning">SHOW</a>
+                </div>
+                </div>
+
+                <!-- Meals -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/fourth-back.jpg" alt="Meals">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-primary fw-bold">MEALS</h4>
+                    <p class="card-text">Complete meals served with rice, bread, and sides.</p>
+                    <a href="#" class="btn btn-outline-primary">SHOW</a>
+                </div>
+                </div>
+
+                <!-- Fries -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/fries.jpg" alt="Fries">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-warning fw-bold">FRIES</h4>
+                    <p class="card-text">Crispy golden French fries with dips.</p>
+                    <a href="#" class="btn btn-outline-warning">SHOW</a>
+                </div>
+                </div>
+
+                <!-- Shawerma -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/shawerma.jpg" alt="Shawerma">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-secondary fw-bold">SHAWERMA</h4>
+                    <p class="card-text">Authentic shawerma rolls with garlic sauce.</p>
+                    <a href="#" class="btn btn-outline-secondary">SHOW</a>
+                </div>
+                </div>
+
+                <!-- Meat -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/meat.jpg" alt="Meat">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-danger fw-bold">MEAT</h4>
+                    <p class="card-text">Tender and flavorful grilled meat dishes.</p>
+                    <a href="#" class="btn btn-outline-danger">SHOW</a>
+                </div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="card col-12 col-sm-6 col-lg-4 shadow-sm border-0">
+                <img class="card-img-top" src="images/pastries.jpg" alt="Pastries">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-info fw-bold">PASTRIES</h4>
+                    <p class="card-text">Freshly baked pastries with sweet and savory fillings.</p>
+                    <a href="#" class="btn btn-outline-info">SHOW</a>
+                </div>
+                </div>
+
+            </div>
+            </section>
+
+
+        <section>
+            <div class="sixth mt-5"></div>
+        </section>
+
+        <section class="seventh py-5" style="background: linear-gradient(135deg, #1f2937, #111827);">
+        <div class="container">
+            <div class="seventh-head text-center mb-5">
+            <h2 class="text-white fw-bold">..Thanks For..</h2>
+            </div>
+            <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-12 col-lg-4 card-anim">
+                <div class="card h-100 rounded-4 border-0 shadow overflow-hidden position-relative">
+                <img src="images/person.jpg" class="card-img-top h-100 object-fit-cover" alt="Person">
+                <div class="card-img-overlay d-flex flex-column justify-content-end p-3" style="background:rgba(0,0,0,0.4);">
+                    <h4 class="text-white">All Thanks And Appreciation</h4>
+                    <p class="text-light small">June 22, 2025</p>
+                    <div class="text-center">
+                    <img src="images/person.jpg" class="rounded-circle border border-3 border-white" width="90" height="90" alt="Person">
+                    <h5 class="mt-2 text-white">Eng: Salem Mohamed</h5>
+                    <p class="text-light mb-0">Director Of UI/UX</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-lg-4 card-anim">
+                <div class="card h-100 rounded-4 border-0 shadow overflow-hidden position-relative">
+                <img src="images/person2.jpg" class="card-img-top h-100 object-fit-cover" alt="Person">
+                <div class="card-img-overlay d-flex flex-column justify-content-end p-3" style="background:rgba(0,0,0,0.4);">
+                    <h4 class="text-white">All Thanks And Appreciation</h4>
+                    <p class="text-light small">June 22, 2025</p>
+                    <div class="text-center">
+                    <img src="images/person2.jpg" class="rounded-circle border border-3 border-white" width="90" height="90" alt="Person">
+                    <h5 class="mt-2 text-white">Eng: Mohamed Hady</h5>
+                    <p class="text-light mb-0">Content Creator</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-lg-4 card-anim">
+                <div class="card h-100 rounded-4 border-0 shadow overflow-hidden position-relative">
+                <img src="images/person3.jpg" class="card-img-top h-100 object-fit-cover" alt="Person">
+                <div class="card-img-overlay d-flex flex-column justify-content-end p-3" style="background:rgba(0,0,0,0.4);">
+                    <h4 class="text-white">All Thanks And Appreciation</h4>
+                    <p class="text-light small">June 22, 2025</p>
+                    <div class="text-center">
+                    <img src="images/person3.jpg" class="rounded-circle border border-3 border-white" width="90" height="90" alt="Person">
+                    <h5 class="mt-2 text-white">Eng: Amgad Fathy</h5>
+                    <p class="text-light mb-0">Web Developer</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+
+
+    <section class="my-5" style="background: #f8fafc;">
+    <div class="eighth">
+
+        <!-- Pizza -->
+        <div class="container my-5">
+        <div class="row">
+            <div class="col-md-5 p-0 position-relative">
+            <img src="images/lpizza.jpg" class="img-fluid w-100 clipped-img rounded-start" alt="Pizza">
+            </div>
+            <div class="col-md-7 bg-white p-4 shadow rounded-end">
+            <h3 class="fw-bold text-danger">PIZZA</h3>
+            <small class="text-muted">Mon, May 25th 2020</small>
+            <div class="progress my-3" style="width:25%; height: 4px;">
+                <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" style="width:70%"></div>
+            </div>
+            <p>
+                Our pizza combines a crispy crust with a rich, flavorful sauce and the freshest toppings — baked to perfection for an unforgettable bite.  
+                Every slice tells a story of tradition mixed with innovation, crafted to satisfy your cravings.  
+                From classic Margherita to loaded meat-lovers, we bring you an experience full of flavor.  
+                It’s not just food; it’s a slice of happiness shared with family and friends.
+            </p>
+            <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 43 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play Episode</button>
+            </div>
+        </div>
+        </div>
+
+        <!-- Salad -->
+        <div class="container my-5">
+        <div class="row flex-md-row-reverse">
+            <div class="col-md-5 p-0 position-relative">
+            <img src="images/lsalad.jpg" class="img-fluid w-100 clipped-img rounded-start" alt="Salad">
+            </div>
+            <div class="col-md-7 bg-white p-4 shadow rounded-end">
+            <h3 class="fw-bold text-success">SALAD</h3>
+            <small class="text-muted">Mon, May 25th 2020</small>
+            <div class="progress my-3" style="width:25%; height: 4px;">
+                <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width:60%"></div>
+            </div>
+            <p>
+                Fresh, colorful, and full of nutrients — our salad is the perfect balance between health and taste, made with farm-fresh ingredients.  
+                Each bowl is packed with crunchy vegetables, drizzled with homemade dressing, and designed to boost your energy.  
+                Whether you prefer it light or hearty, our salads can stand alone as a meal or complement any dish.  
+                A true celebration of freshness in every bite.
+            </p>
+            <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 43 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play Episode</button>
+            </div>
+        </div>
+        </div>
+
+        <!-- Fries -->
+        <div class="container my-5">
+        <div class="row">
+            <div class="col-md-5 p-0 position-relative">
+            <img src="images/lfries.jpg" class="img-fluid w-100 clipped-img rounded-start" alt="Fries">
+            </div>
+            <div class="col-md-7 bg-white p-4 shadow rounded-end">
+            <h3 class="fw-bold text-warning">FRIES</h3>
+            <small class="text-muted">Mon, May 25th 2020</small>
+            <div class="progress my-3" style="width:25%; height: 4px;">
+                <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" style="width:80%"></div>
+            </div>
+            <p>
+                Golden, crispy, and lightly salted — our fries are the ultimate side dish, perfect on their own or paired with any of our meals.  
+                Each bite gives you that satisfying crunch, followed by a fluffy potato interior.  
+                Served hot and fresh, they’re ideal for dipping in your favorite sauce.  
+                Simple, yet impossible to resist — fries that make every meal complete.
+            </p>
+            <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 43 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play Episode</button>
+            </div>
+        </div>
+        </div>
+
+        <!-- Shawerma -->
+        <div class="container my-5">
+        <div class="row flex-md-row-reverse">
+            <div class="col-md-5 p-0 position-relative">
+            <img src="images/lshawerma.jpg" class="img-fluid w-100 clipped-img rounded-start" alt="Shawerma">
+            </div>
+            <div class="col-md-7 bg-white p-4 shadow rounded-end">
+            <h3 class="fw-bold text-primary">SHAWERMA</h3>
+            <small class="text-muted">Mon, May 25th 2020</small>
+            <div class="progress my-3" style="width:25%; height: 4px;">
+                <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width:65%"></div>
+            </div>
+            <p>
+                Juicy, tender meat wrapped in warm bread and topped with our special sauces — shawerma that melts in your mouth with every bite.  
+                Inspired by authentic Middle Eastern flavors, each wrap is marinated with a secret blend of spices.  
+                Served with fresh veggies and a touch of creamy tahini, it’s a complete meal on the go.  
+                Shawerma is not just food — it’s comfort, tradition, and taste in one bite.
+            </p>
+            <button class="btn btn-dark btn-sm">🎧 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 43 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play Episode</button>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="social-icons text-center my-4">
+    <a href="#">
+        <div class="eighth-item">
+        <img src="images/what'sapp.gif" alt="WhatsApp">
+        </div>
+    </a>
+    <a href="#">
+        <div class="eighth-item">
+        <img src="images/instgram.gif" alt="Instagram">
+        </div>
+    </a>
+    <a href="#">
+        <div class="eighth-item">
+        <img src="images/linked.gif" alt="LinkedIn">
+        </div>
+    </a>
+    <a href="#">
+        <div class="eighth-item">
+        <img src="images/twitter.gif" alt="Twitter">
+        </div>
+    </a>
+    </div>
+    </section>
+
+
+
+
+
+<footer class="text-bg-dark p-4">
+  <hr class="bg-white">
+
+  <!-- الجزء العلوي -->
+  <div class="content container">
+    <div class="row text-center my-4">
+      
+      <!-- العمود الأول -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <img src="images/logo.gif" alt="image" 
+             class="rounded-circle mb-2" style="width: 80px; height:80px;">
+        <span class="h4 d-block text-warning">Good Company</span>
+        <p><strong>TEL:</strong> 000-000-000</p>
+        <p><strong>Address:</strong> Egypt</p>
+        <p><strong>Fax:</strong> 000-000-000</p>
+      </div>
+
+      <!-- العمود الثاني -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <img src="images/logo.gif" alt="image" 
+             class="rounded-circle mb-2" style="width: 80px; height:80px;">
+        <span class="h4 d-block text-success">Important Links</span>
+        <p><strong>Visit Us</strong></p>
+        <p>Take A Look</p>
+        <p>Your Health Is More Important</p>
+      </div>
+
+      <!-- العمود الثالث -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <img src="images/logo.gif" alt="image" 
+             class="rounded-circle mb-2" style="width: 80px; height:80px;">
+        <span class="h4 d-block text-info">Vision</span>
+        <p><strong>Our Services</strong></p>
+        <p>Provide Best Services</p>
+        <p>You Will Be Better Than Before</p>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="bg-white" style="opacity: 0.2;">
+
+  <!-- الجزء السفلي -->
+  <p class="text-center small text-muted mb-0">
+    © 2025 <span class="text-warning">Flavoro Restaurant</span>. 
+    Taste & Tradition Protected. All Rights Reserved.
+  </p>
+</footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    </body>
+</html>

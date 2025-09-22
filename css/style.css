@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    .effect {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: rgba(0, 200, 255, 0.8); /* لون النور */
+      border-radius: 50%;
+      transform: scale(0);
+      animation: ripple 0.6s linear forwards;
+      pointer-events: none;
+    }
+
+    @keyframes ripple {
+      to {
+        transform: scale(4);
+        opacity: 0;
+      }
+    }
+
+  .navbar .nav-item {
+    padding: 3px 10px;
+    border: none;
+  }
+
+  .navbar .nav-link {
+    transition: all 0.3s ease-in-out;
+    color: #fff; /* الافتراضي أبيض */
+  }
+
+  .navbar .nav-link:hover {
+    border: 0.5px solid goldenrod;
+    color: #ffc107; /* ذهبي عند الـ hover */
+    border-radius: 5px; /* يخلي الشكل أشيك */
+    padding: 3px 12px; /* توسعة بسيطة عند الهوفر */
+  }
+
+
+    main .pos-icons a{
+      color: rgba(218, 165, 32, 0.7);
+    }
+    main .pos-icons a:hover{
+      color: gold
+    }
+    .fourth,.sixth{
+      width: 100%;
+      height: 80vh;
+      border: 1px solid gray;
+      background-image: url(../images/fourth-back.jpg);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-attachment: fixed;
+      background-size: cover;
+    }
+    .fifth .card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.5s ease;
+}
+
+.fifth .card::before {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 123, 255, 0.2); /* لون شفاف */
+  transition: top 0.4s ease;
+  z-index: 1;
+}
+
+.fifth .card:hover::before {
+  top: 0;
+}
+
+.fifth .card:hover {
+  transform: translateY(-8px); /* يرفع الكارد لفوق شوية */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.fifth .card-body {
+  position: relative;
+  z-index: 2; /* عشان النص يفضل فوق التأثير */
+}
+.seventh .card-anim{
+  transform: scale(1,1);
+  transition: 1s;
+}
+.seventh .card-anim:hover{
+  transform: scale(0.8,0.8);
+}
+.seventh .overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.seventh .card {
+  position: relative;
+  overflow: hidden;
+}
+
+.seventh .card-img-overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.8));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.seventh .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  transition: 0.4s ease;
+  border-radius: 16px;
+}
+
+.seventh .card:hover .overlay {
+  background: rgba(0,0,0,0.6);
+}
+
+.seventh .card .card-body {
+  text-align: center;
+}
+
+.seventh .card .card-body h4 {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.seventh .card img.w-50 {
+  border: 3px solid #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.eighth .progress-bar{
+  animation: progress 2s ease 0s 1  forwards ;
+}
+@keyframes progress {
+  to{
+    width: 100%;
+  }
+}
+.item-footer .btn{
+  background-color: black;
+  color: goldenrod;
+}
+.item-footer .btn:hover{
+  background-color: gray;
+  color: black;
+  transform: translateY(-8%);
+}
+    section.my-5 {
+        background: linear-gradient(to bottom right, #f8fafc, #f1f5f9);
+    }
+
+    .eighth .col-md-7 {
+        border-left: 4px solid #f1f5f9;
+    }
+
+    .eighth h3 {
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+        letter-spacing: 1px;
+    }
+
+    .eighth p {
+        line-height: 1.7;
+        font-size: 15px;
+        color: #444;
+    }
+
+    .eighth img {
+        transition: transform 0.4s ease;
+    }
+
+    .eighth img:hover {
+        transform: scale(1.05);
+    }
+
+    .btn-dark {
+        transition:  0.3s ease;
+    }
+
+    .btn-dark:hover {
+        background: #444 ;
+    }
+
+    /* Social Media Icons */
+  .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;       /* مسافة بين الأيقونات */
+  margin-top: 30px;
+}
+
+.eighth-item {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.eighth-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.eighth-item:hover {
+  transform: scale(1.15);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+footer {
+  background: linear-gradient(to right, #0f172a, #1e293b); /* خلفية احترافية */
+}
+
+footer .item p {
+  margin: 5px 0;
+}
+
+footer .h4 {
+  font-weight: bold;
+}
+
+footer img {
+  border: 2px solid #fff;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+footer img:hover {
+  transform: scale(1.1);
+  border-color: #ffc107; /* لون أصفر عند الـ hover */
+}
